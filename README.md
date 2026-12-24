@@ -1,8 +1,6 @@
-# Arduino ProjectS2
+# DreyLab
 
-<p align="center">
-  <img src="./assets/demo.gif" width="600" alt="Demonstração do projeto">
-</p>
+<img width="356" height="200" alt="200" src="https://github.com/user-attachments/assets/e989463b-d7b3-4218-90ae-1843e2cd3d64" />
 
 > **Experimentação, eletrônica e desenvolvimento embarcado.**
 
