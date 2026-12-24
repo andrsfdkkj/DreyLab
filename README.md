@@ -2,7 +2,7 @@
 
 > **Experimentação, eletrônica e desenvolvimento embarcado.**
 
-Este repositório reúne projetos pessoais desenvolvidos com **Arduino**, como parte da minha formação prática em eletrônica e programação.
+Este repositório reúne projetos pessoais desenvolvidos com **Arduino** e **ESP 32** como parte da minha formação prática em eletrônica e programação.
 
 Sou estudante do **[Instituto Federal de Brasília — Campus Ceilândia](https://www.ifb.edu.br/campus-ceilandia)**, no Ensino Médio Integrado ao Técnico em Eletrônica. Além da formação acadêmica, utilizo projetos próprios para transformar os conceitos estudados em sala em sistemas funcionais, explorando a integração entre **hardware e software**.
 
@@ -18,30 +18,36 @@ Para mim, o desenvolvimento de um projeto serve tanto para produzir um resultado
 
 **Plataforma**
 
-* Arduino Uno R3 (genérico)
+* Arduino Uno R3 (Compatível)
+* ESP32 WROOM 30 pinos USB-C
 
 **Programação**
 
-* C++ para Arduino
+* C / C++ para sistemas embarcados
 * Arduino IDE
-* Lógica digital e programação embarcada
+* Lógica digital, arquitetura de microcontroladores e protocolos de comunicação (I2C, SPI, UART)
 
-**Eletrônica**
 
-* LEDs
-* Resistores
-* Botões
-* Buzzer
-* Display de 7 segmentos
-* Capacitores
-* LDR
-* NTC 10k
-* Servomotor SG90
-* HC-SR04
-* Módulo Relé
-* Ferro de Solda
-* Multímetro
-* Pasta para Soldar
+**Eletrônica Básica e Prototipagem**
+
+• Protoboards: 830 pontos e 170 pontos
+• Componentes Passivos e Discretos: Resistores (10Ω a 1MΩ), Capacitores, Diodos Retificadores e Transistores
+• Interface e Controle Manual: Botões tácteis, Chave DIP Switch (8 vias), Potenciômetro Trimpot (10kΩ) e Potenciômetro Linear (5kΩ)
+• Condicionamento de Sinal: Conversor de Nível Lógico Bidirecional (3.3V ↔ 5V)
+• Instrumentação e Montagem: Multímetro e Ferro de Solda
+
+**Sensores e Módulos de Entrada**
+
+• Distância e Ambiente: Sensor Ultrassônico (HC-SR04), Sensor de Chuva / Nível de Água, Fotoresistor (LDR) e Termistor (NTC 10kΩ)
+• Interação Humana: Sensor Touch Capacitivo (TTP223B), Joystick Analógico (KY-023) e Encoder Rotacional (KY-040)
+
+**Atuadores, Displays e Sinalização**
+
+• Displays e Matrizes: Display OLED 0.96" I2C (128x64), Matriz de LED 8x8 (MAX7219) e Display de 7 Segmentos
+• Iluminação: LEDs difusos (Vermelho, Amarelo, Azul, Verde, UV), LED RGB 10mm (Cátodo Comum) e Anel/Módulo de 12 LEDs RGB endereçáveis (WS2812)
+• Atuação Mecânica e Potência: Micro Servomotor (SG90) e Módulo Relé
+• Sinalização Sonora: Buzzer Ativo (5V) e Buzzer Passivo (5V)
+
   
 ## Próximos projetos
 
