@@ -33,8 +33,8 @@ Para mim, o desenvolvimento de um projeto serve tanto para produzir um resultado
 * Protoboards: 830 pontos e 170 pontos
 * Componentes Passivos e Discretos: Resistores (10Ω a 1MΩ), Capacitores, Diodos Retificadores e Transistores
 * Interface e Controle Manual: Botões tácteis, Chave DIP Switch (8 vias), Potenciômetro Trimpot (10kΩ) e Potenciômetro Linear (5kΩ)
-* Condicionamento de Sinal: Conversor de Nível Lógico Bidirecional (3.3V ↔ 5V)
-* Instrumentação e Montagem: Multímetro e Ferro de Solda
+* Condicionamento de Sinal: Conversor de Nível Lógico Bidirecional (3.3V <-> 5V)
+* Instrumentação e Montagem: Kit Ferro de solda + Multímetro digital
 
 **Sensores e Módulos de Entrada**
 
