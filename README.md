@@ -1,8 +1,6 @@
-# DreyLab
+<img width="2172" height="724" alt="0aa82281-7f2b-4bcd-b093-9312a2c4b987" src="https://github.com/user-attachments/assets/e6e17090-8366-4775-bd10-57074d2d5fad"/>
 
-<img width="356" height="200" alt="200" src="https://github.com/user-attachments/assets/e989463b-d7b3-4218-90ae-1843e2cd3d64" />
-
-> **Experimentação, eletrônica e desenvolvimento embarcado.**
+> **"Uma caneta e um código pesam menos que uma enxada..."**
 
 Este repositório reúne projetos pessoais desenvolvidos com **Arduino** e **ESP 32** como parte da minha formação prática em eletrônica e programação.
 
