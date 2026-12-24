@@ -30,27 +30,26 @@ Para mim, o desenvolvimento de um projeto serve tanto para produzir um resultado
 
 **Eletrônica Básica e Prototipagem**
 
-• Protoboards: 830 pontos e 170 pontos
-• Componentes Passivos e Discretos: Resistores (10Ω a 1MΩ), Capacitores, Diodos Retificadores e Transistores
-• Interface e Controle Manual: Botões tácteis, Chave DIP Switch (8 vias), Potenciômetro Trimpot (10kΩ) e Potenciômetro Linear (5kΩ)
-• Condicionamento de Sinal: Conversor de Nível Lógico Bidirecional (3.3V ↔ 5V)
-• Instrumentação e Montagem: Multímetro e Ferro de Solda
+* Protoboards: 830 pontos e 170 pontos
+* Componentes Passivos e Discretos: Resistores (10Ω a 1MΩ), Capacitores, Diodos Retificadores e Transistores
+* Interface e Controle Manual: Botões tácteis, Chave DIP Switch (8 vias), Potenciômetro Trimpot (10kΩ) e Potenciômetro Linear (5kΩ)
+* Condicionamento de Sinal: Conversor de Nível Lógico Bidirecional (3.3V ↔ 5V)
+* Instrumentação e Montagem: Multímetro e Ferro de Solda
 
 **Sensores e Módulos de Entrada**
 
-• Distância e Ambiente: Sensor Ultrassônico (HC-SR04), Sensor de Chuva / Nível de Água, Fotoresistor (LDR) e Termistor (NTC 10kΩ)
-• Interação Humana: Sensor Touch Capacitivo (TTP223B), Joystick Analógico (KY-023) e Encoder Rotacional (KY-040)
+* Distância e Ambiente: Sensor Ultrassônico (HC-SR04), Sensor de Chuva / Nível de Água, Fotoresistor (LDR) e Termistor (NTC 10kΩ)
+* Interação Humana: Sensor Touch Capacitivo (TTP223B), Joystick Analógico (KY-023) e Encoder Rotacional (KY-040)
+
 
 **Atuadores, Displays e Sinalização**
 
-• Displays e Matrizes: Display OLED 0.96" I2C (128x64), Matriz de LED 8x8 (MAX7219) e Display de 7 Segmentos
-• Iluminação: LEDs difusos (Vermelho, Amarelo, Azul, Verde, UV), LED RGB 10mm (Cátodo Comum) e Anel/Módulo de 12 LEDs RGB endereçáveis (WS2812)
-• Atuação Mecânica e Potência: Micro Servomotor (SG90) e Módulo Relé
-• Sinalização Sonora: Buzzer Ativo (5V) e Buzzer Passivo (5V)
-
+* Displays e Matrizes: Display OLED 0.96" I2C (128x64), Matriz de LED 8x8 (MAX7219) e Display de 7 Segmentos
+* Iluminação: LEDs difusos (Vermelho, Amarelo, Azul, Verde, UV), LED RGB 10mm (Cátodo Comum) e Anel/Módulo de 12 LEDs RGB endereçáveis (WS2812)
+* Atuação Mecânica e Potência: Micro Servomotor (SG90) e Módulo Relé
+* Sinalização Sonora: Buzzer Ativo (5V) e Buzzer Passivo (5V)
   
 ## Próximos projetos
-
 Este repositório permanece em desenvolvimento.
 
 À medida que avanço na formação técnica, novos projetos serão adicionados envolvendo **sensoriamento, automação, controle, eletrônica digital, comunicação entre dispositivos e sistemas embarcados**.
