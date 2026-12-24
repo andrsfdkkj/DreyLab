@@ -1,5 +1,9 @@
 # Arduino ProjectS2
 
+<p align="center">
+  <img src="./assets/demo.gif" width="600" alt="Demonstração do projeto">
+</p>
+
 > **Experimentação, eletrônica e desenvolvimento embarcado.**
 
 Este repositório reúne projetos pessoais desenvolvidos com **Arduino** e **ESP 32** como parte da minha formação prática em eletrônica e programação.
